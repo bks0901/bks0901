@@ -4,8 +4,8 @@ Full-stack web developer (NestJS / Django / NextJS / Spring Boot)
 
 <br />
 
-- 🛠️ 5년차 실무 경험: 기획 ~ 운영까지 참여한 B2C/B2B 서비스 개발
-- 🧠 최근 관심: k8s, wiki 구성, 데이터 정합성 등
+- 🛠️ 6년차 실무 경험: 기획 ~ 운영까지 참여한 B2C/B2B 서비스 개발
+- 🧠 최근 관심: oracle 및 wiki 구성, 루프 엔지니어링, 데이터 정합성 등
 - 📚 현재 진행: DDIA 등 학습 및 사이드 프로젝트 개발
 <br />
 
